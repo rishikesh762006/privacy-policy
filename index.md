@@ -34,7 +34,7 @@ We may update our Privacy Policy from time to time. We will notify you of any ch
 Contact Us
 If you have any questions about this Privacy Policy, please contact us:
 
-By email: contact@sarthium.com (or your preferred contact email)
+By email: rishikesh762006@gmail.com
 
 Developer: Rishikesh Upadhyay, Sarthium
 
